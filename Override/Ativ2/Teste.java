@@ -13,10 +13,10 @@ public class Teste {
 		System.out.println("Nome: ");
 		String nomeCamiseta = leitor.nextLine();
 		
-		System.out.println("Preço: ");
+		System.out.println("PreÃ§o: ");
 		double valorCamiseta = Double.parseDouble(leitor.nextLine());
 				
-		System.out.println("Código: ");
+		System.out.println("CÃ³digo: ");
 		int codigoCamiseta = Integer.parseInt(leitor.nextLine());
 		
 		System.out.println("Tamanho: ");
@@ -29,10 +29,10 @@ public class Teste {
 		System.out.println("Nome: ");
 		String nomeSapato = leitor.nextLine();
 		
-		System.out.println("Preço: ");
+		System.out.println("PreÃ§o: ");
 		double valorSapato = Double.parseDouble(leitor.nextLine());
 		
-		System.out.println("Código: ");
+		System.out.println("CÃ³digo: ");
 		int codigoSapato = Integer.parseInt(leitor.nextLine());
 		
 		System.out.println("Tamanho: ");
