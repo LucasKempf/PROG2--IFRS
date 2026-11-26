@@ -29,7 +29,7 @@ public class Camiseta extends Produto {
 	
 	public void imprimir () {
 		super.imprimir();
-		System.out.println("Código: " + this.codigo);
+		System.out.println("CÃ³digo: " + this.codigo);
 		System.out.println("Tamanho: " + this.size);
 	}
 	
