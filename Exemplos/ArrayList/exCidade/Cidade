@@ -1,0 +1,26 @@
+package exemplo2;
+
+public class Cidade {
+
+	private String nome;
+	private String prefeito;
+	
+	public Cidade(String nome, String prefeito) {
+		super();
+		this.nome = nome;
+		this.prefeito = prefeito;
+	}
+	public String getNome() {
+		return nome;
+	}
+	public void setNome(String nome) {
+		this.nome = nome;
+	}
+	public String getPrefeito() {
+		return prefeito;
+	}
+	public void setPrefeito(String prefeito) {
+		this.prefeito = prefeito;
+	}
+	
+}
