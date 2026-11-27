@@ -1,0 +1,34 @@
+package exemplo;
+
+import java.util.ArrayList;
+
+public class Exemplo1 {
+
+	public static void main(String[] args) {
+		
+		//ArrayList é uma forma de lista usada para armazenar objetor.
+		//ArrayList NÃO é usado para armazenar tipos de dados primitivos.
+		
+		ArrayList<String> lista = new ArrayList<String>();
+
+		String c1 = "Feliz";
+		lista.add(c1);
+		
+		lista.add("Vale Real");
+		lista.add(0,"Alto Feliz");
+		
+		lista.remove(1);
+		
+		//lista.clear();
+		
+		for (int i = 0; i < lista.size(); i++) {
+			System.out.println(lista.get(i));
+		}
+		
+		//System.out.println(lista.get(0));
+		//System.out.println(lista.get(1));
+		//System.out.println(lista.get(2));
+		
+	}
+
+}
