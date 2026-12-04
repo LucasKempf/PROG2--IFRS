@@ -1,0 +1,30 @@
+package ex1;
+
+public class Atmosfera {
+
+	private double pressao;
+	private String composicao;
+	
+	public Atmosfera(double pressao, String composicao) {
+		super();
+		this.pressao = pressao;
+		this.composicao = composicao;
+	}
+
+	public double getPressao() {
+		return pressao;
+	}
+
+	public void setPressao(double pressao) {
+		this.pressao = pressao;
+	}
+
+	public String getComposicao() {
+		return composicao;
+	}
+
+	public void setComposicao(String composicao) {
+		this.composicao = composicao;
+	}
+	
+}
